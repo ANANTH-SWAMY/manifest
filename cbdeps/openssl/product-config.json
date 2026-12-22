@@ -22,6 +22,19 @@
                         "windows_msvc2022" ],
             "do-build": false,
             "keep_git": true
+        },
+        "cbdeps/openssl/3.x.x-fips.xml": {
+            "restricted": false,
+            "start_build": 10000,
+            "jenkins_server": "server.jenkins.couchbase.com",
+            "jenkins_job": "cbdeps-build",
+            "jenkins_job_parameters": {
+                "PROFILES": "-fips"
+            },
+            "platforms": [ "linux",
+                        "linux:aarch64" ],
+            "do-build": false,
+            "keep_git": true
         }
     }
 }
